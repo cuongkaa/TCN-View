@@ -1,0 +1,13 @@
+@import './styles/base.css';
+@import './styles/navbar.css';
+@import './styles/hero.css';
+@import './styles/about.css';
+@import './styles/experience.css';
+@import './styles/spotify.css';
+@import './styles/border-glow.css';
+@import './styles/portfolio.css';
+@import './styles/portfolio-extra.css';
+@import './styles/project-detail.css';
+@import './styles/contact.css';
+@import './styles/guestbook.css';
+@import './styles/footer.css';

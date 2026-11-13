@@ -1,0 +1,19 @@
+.project-detail-page { color: #f8fafc; background: radial-gradient(at 12% 44%, #0369a133, transparent 46%), radial-gradient(at 92% 8%, #25378b33, transparent 40%), #050516; width: 100%; min-height: 100dvh; }
+.project-detail-inner { zoom: 0.85; width: min(1664px, 100%); margin: 0 auto; padding: clamp(32px, 5vw, 88px) clamp(24px, 6.7vw, 128px) 72px; }
+.project-detail-breadcrumbs { color: #cbd5e1; align-items: center; gap: 20px; min-width: 0; margin-bottom: clamp(48px, 6.5vw, 100px); font-size: 1.05rem; display: flex; }
+.project-detail-back { color: #e2e8f0; min-height: 58px; font: inherit; cursor: pointer; background: #ffffff0e; border: 1px solid #ffffff1c; border-radius: 16px; flex: none; align-items: center; gap: 12px; padding: 0 22px; transition: background 0.2s, border-color 0.2s; display: inline-flex; }
+.project-detail-back:hover { background: #ffffff1f; border-color: #ffffff38; }
+.project-detail-crumb-muted, .project-detail-crumb-chevron { color: #8490a3; }
+.project-detail-crumb-current { color: #e2e8f0; text-overflow: ellipsis; white-space: nowrap; overflow: hidden; }
+.project-detail-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); align-items: start; gap: clamp(48px, 6vw, 110px); display: grid; }
+.project-detail-copy { min-width: 0; }
+.project-detail-title { color: #f8fafc; letter-spacing: -0.045em; overflow-wrap: anywhere; margin: 0 0 48px; font-size: clamp(3rem, 5vw, 5.3rem); font-weight: 800; line-height: 0.99; }
+.project-detail-description { color: #b8bdca; margin: 0 0 52px; font-size: clamp(1.1rem, 1.5vw, 1.55rem); line-height: 1.65; }
+.project-detail-tech h2 { color: #e2e8f0; align-items: center; gap: 14px; margin: 0 0 28px; font-size: clamp(1.2rem, 1.8vw, 1.65rem); font-weight: 750; display: flex; }
+.project-detail-tech-list { flex-wrap: wrap; gap: 12px; display: flex; }
+.project-detail-tech-chip { color: #e2e8f0; background: #ffffff0d; border: 1px solid #ffffff1f; border-radius: 12px; align-items: center; gap: 10px; padding: 10px 16px; font-size: 0.95rem; font-weight: 600; display: inline-flex; }
+.project-detail-tech-chip img { width: 22px; height: 22px; object-fit: contain; }
+.project-detail-tech-chip img.is-light { filter: brightness(0) invert(); }
+.project-detail-preview { border-radius: 20px; overflow: hidden; border: 1px solid #ffffff1a; aspect-ratio: 16 / 10; }
+.project-detail-preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 900px) { .project-detail-layout { grid-template-columns: minmax(0, 1fr); } }

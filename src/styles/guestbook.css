@@ -1,0 +1,29 @@
+.contact-comments-panel { background: radial-gradient(at 100% 0, #3b82f613, transparent 42%), linear-gradient(145deg, #0d121da8, #070a119e); }
+.contact-comments-header { border-bottom: 1px solid #ffffff1a; align-items: center; gap: 12px; margin-bottom: 26px; padding-bottom: 18px; display: flex; }
+.contact-comments-icon { color: #e5e7eb; background: #ffffff1c; border-radius: 9px; flex: none; place-items: center; width: 36px; height: 36px; display: grid; }
+.contact-comments-header h2 { color: #f8fafc; margin: 0; font-size: 1.12rem; font-weight: 750; }
+.contact-comments-header h2 span { color: #a1a1aa; font-weight: 600; }
+.contact-photo-input { clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); width: 1px; height: 1px; position: absolute; overflow: hidden; }
+.contact-photo-picker { color: #e2e8f0; cursor: pointer; background: #ffffff0b; border: 1px dashed #ffffff21; border-radius: 9px; justify-content: center; align-items: center; gap: 8px; min-height: 58px; padding: 8px 12px; display: flex; }
+.contact-photo-picker:hover { background: #ffffff14; }
+.contact-photo-hint, .contact-storage-note { color: #939baa; text-align: center; margin: 4px 0 0; font-size: 0.75rem; line-height: 1.4; }
+.contact-comment-error { color: #fca5a5; margin: 0; font-size: 0.82rem; }
+.contact-comment-cooldown { background: #94a3b833; border-radius: 999px; width: 100%; height: 5px; overflow: hidden; }
+.contact-comment-cooldown-progress { border-radius: inherit; background: #3478f6; height: 100%; transition: width 1s linear; display: block; }
+.contact-comment-cooldown-label { color: #a1a9b8; text-align: right; margin: -8px 0 0; font-size: 0.82rem; }
+.contact-comments-list { scrollbar-color: #fff3 transparent; scrollbar-width: thin; max-height: 360px; margin-top: 16px; overflow-y: auto; }
+.contact-comment-item { border-bottom: 1px solid #ffffff0e; gap: 12px; padding: 16px 6px; display: flex; }
+.contact-comment-avatar { object-fit: cover; border-radius: 50%; flex: none; place-items: center; width: 34px; height: 34px; display: grid; }
+.contact-comment-avatar-fallback { color: #cbd5e1; background: #ffffff1a; }
+.contact-comment-content { flex: 1; min-width: 0; }
+.contact-comment-meta { justify-content: space-between; align-items: baseline; gap: 12px; display: flex; }
+.contact-comment-meta strong { color: #f1f5f9; font-size: 0.84rem; }
+.contact-comment-meta time { color: #929baa; flex: none; font-size: 0.68rem; }
+.contact-comment-content p, .contact-comments-empty { color: #c1c7d2; overflow-wrap: anywhere; margin: 4px 0 0; font-size: 0.82rem; line-height: 1.5; }
+.contact-comment-skeleton-list { gap: 12px; display: grid; }
+.contact-comment-skeleton { background: #070c196b; border: 1px solid #94a3b814; border-radius: 14px; align-items: flex-start; gap: 12px; padding: 14px; display: flex; }
+.contact-comment-skeleton-avatar { border-radius: 50%; flex: 0 0 38px; width: 38px; height: 38px; }
+.contact-comment-skeleton-copy { gap: 9px; width: 100%; padding-top: 3px; display: grid; }
+.contact-comment-skeleton-name { border-radius: 6px; width: 35%; height: 12px; }
+.contact-comment-skeleton-line { border-radius: 6px; width: 92%; height: 10px; }
+.contact-comment-skeleton-line-short { width: 58%; }
