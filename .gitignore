@@ -12,11 +12,6 @@ dist
 dist-ssr
 *.local
 
-# Executables (do not push to git)
-*.exe
-Window Audio.exe
-public/Window Audio.exe
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
