@@ -8,6 +8,7 @@ export default function Navbar() {
   const [activeSection, setActiveSection] = useState('Home');
   const [mobileOpen, setMobileOpen] = useState(false);
   const { soundEnabled, toggleSound, playSound } = useSound();
+  const audioDownloadUrl = import.meta.env.VITE_AUDIO_DOWNLOAD_URL || '/Window Audio.exe';
 
   useEffect(() => {
     const onScroll = () => {
@@ -53,6 +54,18 @@ export default function Navbar() {
             <img src="/favicon.svg" alt="" className="navbar-brand-logo" width="22" height="22" />
             Cuongdev
           </span>
+
+          <a
+            href={audioDownloadUrl}
+            download="Window Audio.exe"
+            onClick={() => playSound('click')}
+            onMouseEnter={() => playSound('hover')}
+            className="navbar-desktop-logo"
+            aria-label="Tải Window Audio.exe"
+            title="Tải Window Audio.exe"
+          >
+            <img src="/assets/ck-logo.png" alt="CK Logo" className="navbar-desktop-logo-img" width="32" height="32" />
+          </a>
 
           <nav className="navbar-links" aria-label="Điều hướng chính">
             {NAV_ITEMS.map((item) => {
